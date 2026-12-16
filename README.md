@@ -143,6 +143,3 @@ python -m streamlit run app.py
 ```
 
 The monitor uses the calibrated warning threshold rather than the raw `IsolationForest.predict()` contamination cutoff for the operational anomaly decision. This avoids treating normal traffic as anomalous merely because its scale differs from a synthetic training dataset.
-
-## Attribution
-Original project by Laura Hernandez: https://github.com/LauraDaheq/Network-Anomaly-Detector
