@@ -146,8 +146,3 @@ The monitor uses the calibrated warning threshold rather than the raw `Isolation
 
 ## Attribution
 Original project by Laura Hernandez: https://github.com/LauraDaheq/Network-Anomaly-Detector
-
-## Attribution
-Adapted with permission from https://github.com/LauraDaheq/Network-Anomaly-Detector
-
-This repository previously hosted CNGChatbot and was repurposed in December 2026.
