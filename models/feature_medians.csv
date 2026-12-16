@@ -1,0 +1,2 @@
+latency_ms,packet_loss_pct,packets_sent_rate,packets_recv_rate,bytes_sent_rate,bytes_recv_rate,throughput_tx_mbps,throughput_rx_mbps
+19.93411361242901,1.2244431785582044,50.0,52.0,49703.0,51060.0,0.397624,0.40848

@@ -1,0 +1,25 @@
+{
+  "feature_cols": [
+    "latency_ms",
+    "packet_loss_pct",
+    "packets_sent_rate",
+    "packets_recv_rate",
+    "bytes_sent_rate",
+    "bytes_recv_rate",
+    "throughput_tx_mbps",
+    "throughput_rx_mbps"
+  ],
+  "contamination": 0.05,
+  "n_estimators": 300,
+  "thresholds": {
+    "normal": -2.7916247177811214e-17,
+    "warning": -2.7916247177811214e-17,
+    "critical": 0.04172305293961165
+  },
+  "training_date": "2026-12-16T00:28:45.031061+00:00",
+  "training_samples": 1520,
+  "normal_samples": 1900,
+  "known_anomaly_samples": 100,
+  "model_type": "RobustScaler + IsolationForest",
+  "score_definition": "anomaly_score = -IsolationForest.decision_function"
+}

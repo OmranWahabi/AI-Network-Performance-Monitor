@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+streamlit
+jupyter
+psutil
+joblib
+reportlab
