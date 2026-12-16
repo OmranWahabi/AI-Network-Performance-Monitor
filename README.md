@@ -1,4 +1,4 @@
-# Network Anomaly Detector
+# AI Network Performance Monitor
 
 ## Overview
 
